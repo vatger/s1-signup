@@ -12,7 +12,7 @@
             <h2 class="text-2xl font-semibold text-primary-900 dark:text-white tracking-[-0.02em] mb-6">My Progress</h2>
 
             <!-- Upgrade Status -->
-            <div class="mb-8 pb-8 border-b border-secondary-200 dark:border-secondary-800">
+            <div class="mb-8 {% if can_upgrade or has_upgraded%} pb-8 {%else%} pb-2 {% endif %} border-b border-secondary-200 dark:border-secondary-800">
                 {% if can_upgrade and not has_upgraded %}
                     <a href="{% url 'upgrade' %}" class="inline-flex items-center justify-center gap-2 rounded-xl px-6 py-2.5 font-semibold text-white bg-primary-900 hover:bg-primary-800 dark:bg-secondary-800 dark:hover:bg-secondary-700 border border-transparent dark:border-secondary-700 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent">
                         Request Rating
